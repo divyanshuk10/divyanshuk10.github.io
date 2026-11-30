@@ -1,24 +1,22 @@
-# Divyanshu Kumar — Personal Portfolio
+# Hello, My World.
 
-Personal engineering portfolio hosted at https://divyanshuk10.github.io/ using GitHub Pages.
+Personal digital world of Divyanshu Kumar. Always building. Always becoming.
 
-## Structure
+## Implementation
 
-- `index.html` — accessible, responsive portfolio homepage with inline CSS and a small year script.
-- Legacy YouFuel files remain in the repository for now and are not needed by the new homepage. Clean them up only after auditing dependencies and confirming deployment.
+`index.html` contains the responsive homepage, original SVG orbital artwork, six-region explorer, day/night theme with local persistence, professional journey, selected work, engineering philosophy, Library, Lab and contact links. No build step or external dependencies.
 
-## Development
+## Local preview
 
-Open `index.html` in a browser or serve the repository with `python3 -m http.server 8000`. No build step or package dependencies are needed.
+Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000/.
 
 ## Deployment
 
-The default branch is `master`. Changes are proposed on `redesign/portfolio-2026`. Review and merge the pull request when ready; GitHub Pages should be configured to deploy from `master` at the repository root. Confirm under Settings → Pages. If the site is hosted via GitHub Actions, verify the workflow before merging.
+Review the redesign branch before merging into `master`. Confirm GitHub Pages deployment settings. Legacy assets are retained until a separate cleanup review.
 
-## Before launch
+## Before release
 
-- Confirm all biography, role and experience content.
-- Add verified project case studies and links, if available.
-- Add contact links only with owner approval.
-- Test mobile navigation, keyboard access, metadata, and Lighthouse scores.
-- Remove unused legacy assets in a separate cleanup change.
+- Verify professional content and public-safe project descriptions.
+- Review keyboard navigation, accessibility, reduced motion, contrast and Lighthouse performance.
+- Add approved resume and detailed case studies as follow-up work.
+- Planned writing and experiments are explicitly marked as such.
