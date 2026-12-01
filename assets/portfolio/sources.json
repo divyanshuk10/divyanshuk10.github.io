@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Dart",
+    "url": "https://dart.dev/assets/img/logo_lockup_dart_horizontal.png",
+    "path": "assets/portfolio/dart.png"
+  },
+  {
+    "name": "Figma",
+    "url": "https://static.figma.com/app/icon/2/icon-256.png",
+    "path": "assets/portfolio/figma.png"
+  },
+  {
+    "name": "Cursor",
+    "url": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/brand/brand-logo-12.svg",
+    "path": "assets/portfolio/cursor.svg"
+  },
+  {
+    "name": "Android",
+    "url": "https://developer.android.com/static/images/brand/android-head_flat.png",
+    "path": "assets/portfolio/android.png"
+  },
+  {
+    "name": "Flutter",
+    "url": "https://flutter.dev/assets/icon_flutter.4262c71228b7aa391e995fe5f1d57795.png",
+    "path": "assets/portfolio/flutter.png"
+  },
+  {
+    "name": "AgreeYa Solutions",
+    "url": "https://agreeya.com/wp-content/uploads/2025/05/AgreeYa-Logo_latest.svg",
+    "path": "assets/portfolio/agreeya-solutions.svg"
+  },
+  {
+    "name": "To The New",
+    "url": "https://www.tothenew.com/themes/custom/ttnd/images/header-logo.svg",
+    "path": "assets/portfolio/to-the-new.svg"
+  },
+  {
+    "name": "Nagarro",
+    "url": "https://www.nagarro.com/hubfs/EI_nagarro-logo_1-1.svg",
+    "path": "assets/portfolio/nagarro.svg"
+  },
+  {
+    "name": "Home Credit",
+    "url": "https://www.homecredit.co.in/assets/images/icons/logo.svg",
+    "path": "assets/portfolio/home-credit.svg"
+  },
+  {
+    "name": "Uolo",
+    "url": "https://www.uolo.com/images/logo.svg",
+    "path": "assets/portfolio/uolo.svg"
+  },
+  {
+    "name": "Tata Play OTT",
+    "url": "https://www.tataplay.com/assets/images/tata-sky-logo1.png",
+    "path": "assets/portfolio/tata-play-ott.png"
+  },
+  {
+    "name": "Visual Studio Code",
+    "url": "https://code.visualstudio.com/assets/branding/code-stable.png",
+    "path": "assets/portfolio/visual-studio-code.png"
+  }
+]
