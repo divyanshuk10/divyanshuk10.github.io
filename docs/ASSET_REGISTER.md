@@ -23,7 +23,7 @@ Review date: 2026-11-30. This is a source-discovery register, not a grant of per
 | Android | https://developer.android.com/distribute/marketing-tools/brand-guidelines | Official flat robot PNG; CC BY 3.0 attribution; orbit and credits |
 | Android Studio | https://developer.android.com/legal | Text only |
 | Flutter | https://flutter.dev/brand | Official PNG; personal-site support provision and trademark notice; orbit and credits |
-| Dart | https://dart.dev/brand | Text only |
+| Dart | https://dart.dev/brand | Original official PNG; personal website use with attribution |
 | Java | https://www.oracle.com/legal/logos/ | Text only |
 | Kotlin | https://kotlinlang.org/ | Text only |
 | Swift | https://www.swift.org/ | Text only |
@@ -67,3 +67,8 @@ Both are referenced remotely; original bytes, MIME and rendering have not been i
 - Stitch: Product icon usage clearance not established. Policy: https://about.google/brand-resource-center/guidance/ Candidate: https://www.gstatic.com/labs-code/stitch/favicon-512x512.png
 
 Supplied local files: OAI_OpenAI-Blossom_White.webp (716×716, 10510 bytes), OAI_OpenAI-Blossom_Black.webp (716×716, 9886 bytes), Icon.webp (400×400, 5864 bytes). Not copied to the public repository. The supplied Copilot SVG is recorded as a deprecated standalone mark candidate, not a current product logo. Prefer original high-resolution product icons or favicons when usage is permitted; availability is not permission.
+
+## Favicon-first policy
+Prefer the largest original favicon declared by an official site, then an approved product icon or original wordmark. Do not substitute an unrelated corporate icon. The exact source and usage conditions must be recorded; fallback to text on failure or unclear permission. No third-party favicon proxy.
+
+Dart original artwork: https://dart.dev/assets/img/logo_lockup_dart_horizontal.png (verified via https://dart.dev/overview; usage policy https://dart.dev/brand and https://dart.dev/terms). Existing attribution applies. No confirmed square favicon found; original horizontal PNG used instead. Remote bytes not locally acquired.
