@@ -72,3 +72,31 @@ Supplied local files: OAI_OpenAI-Blossom_White.webp (716×716, 10510 bytes), OAI
 Prefer the largest original favicon declared by an official site, then an approved product icon or original wordmark. Do not substitute an unrelated corporate icon. The exact source and usage conditions must be recorded; fallback to text on failure or unclear permission. No third-party favicon proxy.
 
 Dart original artwork: https://dart.dev/assets/img/logo_lockup_dart_horizontal.png (verified via https://dart.dev/overview; usage policy https://dart.dev/brand and https://dart.dev/terms). Existing attribution applies. No confirmed square favicon found; original horizontal PNG used instead. Remote bytes not locally acquired.
+
+## Supplied artwork update — 2026-12-01
+
+Original URLs are used without conversion. Remote bytes, dimensions, checksums and availability are not independently verified. No separate permissions obtained. Corporate artwork displayed for factual identification at owner's request; individual policy review remains open. Restricted or mismatched candidates are not displayed. Current banking client identity is withheld; supplied client artwork is not recorded publicly pending disclosure clearance.
+
+- AgreeYa Solutions: display; Employer; supplied corporate artwork. Official resource: https://agreeya.com/; supplied URL: https://agreeya.com/wp-content/uploads/2025/05/AgreeYa-Logo_latest.svg
+- HCL Technologies: hold; Recruitment CDN asset identity and employee brand rules need verification. Official resource: https://www.hcltech.com/disclaimer; supplied URL: https://rmkcdn.successfactors.com/147eb21f/fab47d48-6883-464b-9b8a-8.svg
+- To The New: display; Employer; supplied corporate artwork. Official resource: https://www.tothenew.com/; supplied URL: https://www.tothenew.com/themes/custom/ttnd/images/header-logo.svg
+- Nagarro: display; Current employer; no endorsement implied; employee policy not independently cleared. Official resource: https://www.nagarro.com/; supplied URL: https://www.nagarro.com/hubfs/EI_nagarro-logo_1-1.svg
+- National Career Service: hold; Government service; NCS warns about unauthorized association and logo use. Official resource: https://ncs.gov.in/; supplied URL: https://ncs.gov.in/assets/logo/ncs-small-logo.png
+- Home Credit: display; Project contribution through AgreeYa Solutions. Official resource: https://www.homecredit.co.in/; supplied URL: https://www.homecredit.co.in/assets/images/icons/logo.svg
+- Uolo: display; Project contribution through Technology 9 Labs. Official resource: https://www.uolo.com/; supplied URL: https://www.uolo.com/images/logo.svg
+- Facebook Portal: hold; Facebook social brand is not Portal product artwork; specific use not cleared. Official resource: https://www.meta.com/brand/resources/facebook/logo/; supplied URL: https://z-m-static.xx.fbcdn.net/rsrc.php/yt/r/DUiOg0mJTjz.webp
+- StrongArm: hold; Search thumbnail is not an original rights-holder source. Official resource: https://www.strongarmtech.com/; supplied URL: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRexKPI8O92lEog5EqxcjxyZE-PtyCvf9no-1eFAwE2&s=10
+- Tata Play OTT: display; Project contribution through To The New; supplied corporate artwork, not a Binge-specific mark. Official resource: https://www.tataplay.com/dth/tata-play-media-assets; supplied URL: https://www.tataplay.com/assets/images/tata-sky-logo1.png
+- Technology 9 Labs: hold; Current T9L Venture Studio identity; historical employer continuity not established. Official resource: https://www.t9l.com/about; supplied URL: https://www.t9l.com/favicon-196x196.png
+- McKinley Rice Creative: hold; Redrob product mark is not the historical employer logo. Official resource: https://www.redrob.ai/; supplied URL: https://www.redrob.ai/brand/redrob-symbol-solid.svg
+- Spring Boot: hold; Spring trademark guidelines distinguish word-mark identification from logo permission. Official resource: https://spring.io/trademarks/; supplied URL: https://spring.io/icons/icon-512x512.png?v=96334d577af708644f6f0495dd1c7bc8
+- Android: display; Existing attributed Android robot. Official resource: https://developer.android.com/distribute/marketing-tools/brand-guidelines; supplied URL: https://developer.android.com/static/images/brand/android-head_flat.png
+- VS Code: link; Existing linked icon on credits page. Official resource: https://code.visualstudio.com/brand; supplied URL: https://code.visualstudio.com/assets/branding/code-stable.png
+- Figma: display; Replace earlier artwork with supplied 256px application icon. Official resource: https://www.figma.com/using-the-figma-brand/; supplied URL: https://static.figma.com/app/icon/2/icon-256.png
+- Slack: hold; Corporate lockup includes Salesforce; permission pending. Official resource: https://slack.com/media-kit; supplied URL: https://a.slack-edge.com/d57eb6c/marketing/img/nav/slack-salesforce-logo-nav-black@2x.png
+- Codex: hold; OpenAI Blossom is a corporate mark; product-specific permission pending. Official resource: https://openai.com/brand/; supplied URL: https://images.ctfassets.net/kftzwdyauwt9/77tJ5U1tgxHMZflZ5m4Z24/ace4d8b6ad200d87ebcb69c466344343/Blossom_4k_Icon_1.png?w=3840&q=90&fm=webp
+- Java: hold; Uploaded Coffee Cup artwork requires separate permission; official affinity mark is an alternative. Official resource: https://dev.java/community/affinity/
+- Kotlin: hold; Uploaded Kotlin artwork; official or pre-approved use required. Official resource: https://kotlinfoundation.org/guidelines/
+- iOS: hold; Uploaded iOS graphic provenance and permission not established. Official resource: https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html
+
+Uploaded Java, Kotlin and iOS WebP graphics are not copied to the public repository. No claim of ownership or licence is made.
